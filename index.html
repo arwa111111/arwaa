@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Petal & Stem | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 100px 5%;
+            background: var(--secondary);
+            height: 80vh;
+            overflow: hidden;
+        }
+
+        .hero-text h1 {
+            font-size: 4rem;
+            color: var(--dark);
+        }
+
+        .hero-img img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 50%;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .features {
+            padding: 60px 5%;
+            text-align: center;
+            background: var(--light);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-box {
+            padding: 30px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .feature-box i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .reviews {
+            padding: 60px 5%;
+            background: #fff;
+            text-align: center;
+        }
+
+        .review-card {
+            padding: 30px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            background: #fafafa;
+            transition: 0.3s;
+        }
+
+        .review-card:hover {
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transform: translateY(-5px);
+        }
+
+        .stars i {
+            color: gold;
+            margin-bottom: 15px;
+        }
+
+        .reviewer-img {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 3px solid var(--secondary);
+        }
+
+        .swiper-pagination-bullet-active {
+            background-color: var(--primary) !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="main-header">
+        <a href="index.html" class="logo">Petal & Stem</a>
+        <nav class="nav-links" id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="flowers.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="group.html">Group Info</a>
+        </nav>
+    </header>
+
+    <section class="hero slide-up-element">
+        <div class="hero-text">
+            <h1 style="color: #e84393; text-transform: uppercase;">Fresh Flowers</h1>
+            <p style="font-size: 1.2rem; margin: 20px 0;">Hand-picked arrangements for every occasion. We deliver
+                happiness right to your door.</p>
+            <button class="btn" onclick="welcomeAlert()">Shop Now</button>
+        </div>
+        <div class="hero-img floating-element">
+            <img src="images/flower1.jpg" alt="Beautiful Bouquet">
+        </div>
+    </section>
+
+    <section class="features">
+        <h2 style="font-size: 2.5rem; color: var(--dark);">Why Choose Us?</h2>
+        <div class="features-grid">
+            <div class="feature-box card">
+                <i class="fas fa-truck"></i>
+                <h3>Fast Delivery</h3>
+                <p style="margin-top: 10px; color: #666;">Same-day delivery across the city to ensure your flowers
+                    arrive fresh and vibrant.</p>
+            </div>
+            <div class="feature-box card">
+                <i class="fas fa-seedling"></i>
+                <h3>Fresh & Organic</h3>
+                <p style="margin-top: 10px; color: #666;">We source our plants from the finest organic farms with strict
+                    quality checks.</p>
+            </div>
+            <div class="feature-box card">
+                <i class="fas fa-headset"></i>
+                <h3>Expert Support</h3>
+                <p style="margin-top: 10px; color: #666;">Our botanists are available 24/7 to answer your plant care
+                    questions.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews">
+        <h2 style="margin-bottom: 40px; font-size: 2.5rem;">Customer Reviews</h2>
+
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <div class="review-card">
+                        <img src="images/avatar.png" alt="Huda Alshammari" class="reviewer-img">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"Got a gift for my friend and it was flawless! The packaging was absolutely beautiful."</p>
+                        <h4 style="margin-top: 15px; color: var(--primary);">Huda Alshammari</h4>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="review-card">
+                        <img src="images/avatar.png" alt="Aisha Alqahtani" class="reviewer-img">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>"Customer service was super fast. Highly recommend their weekly subscription box!"</p>
+                        <h4 style="margin-top: 15px; color: var(--primary);">Aisha Alqahtani</h4>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="review-card">
+                        <img src="images/avatar.png" alt="Sara Alharbi" class="reviewer-img">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"Ordered decorations for my coffee corner, beyond imagination! The quality is premium."</p>
+                        <h4 style="margin-top: 15px; color: var(--primary);">Sara Alharbi</h4>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="review-card">
+                        <img src="images/avatar.png" alt="Noor Almutairi" class="reviewer-img">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"Your plants are absolutely brilliant!!! They completely transformed my living room."</p>
+                        <h4 style="margin-top: 15px; color: var(--primary);">Noor Almutairi</h4>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="swiper-pagination" style="position: relative; margin-top: 30px;"></div>
+        </div>
+    </section>
+    <footer class="footer">
+        <p>&copy; 2026 Petal & Stem. All Rights Reserved.</p>
+        <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Snapchat</a></li>
+        </ul>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        function welcomeAlert() {
+            alert("Welcome to Petal & Stem! Redirecting to the shop...");
+            window.location.href = "flowers.html";
+        }
+
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            loop: true,
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            breakpoints: {
+                768: { slidesPerView: 2 },
+                991: { slidesPerView: 3 }
+            }
+        });
+    </script>
+</body>
+
+</html>

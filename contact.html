@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        .contact-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 1000px;
+            margin: 50px auto;
+            gap: 30px;
+            padding: 0 20px;
+        }
+
+        .contact-info {
+            flex: 1 1 300px;
+            background: var(--secondary);
+            padding: 40px;
+            border-radius: 10px;
+        }
+
+        .contact-info h3 {
+            margin-bottom: 20px;
+            color: var(--dark);
+            font-size: 1.8rem;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .info-item i {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-right: 15px;
+            width: 30px;
+            text-align: center;
+        }
+
+        .info-item p {
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .contact-form {
+            flex: 2 1 400px;
+            padding: 40px;
+            background: #fff;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            border-radius: 10px;
+        }
+
+        .contact-form h2 {
+            margin-bottom: 10px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: var(--primary);
+            outline: none;
+        }
+
+        #error-msg {
+            color: red;
+            font-size: 14px;
+            margin-bottom: 15px;
+            display: none;
+            background: #ffe6e6;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="main-header">
+        <a href="index.html" class="logo">Petal & Stem</a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="flowers.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="group.html">Group Info</a>
+        </nav>
+    </header>
+
+    <div class="contact-wrapper slide-up-element">
+        <div class="contact-info">
+            <h3>Get In Touch</h3>
+            <p style="margin-bottom: 30px; color: #666;">Have a question about a specific plant or need help with an
+                order? Reach out to our team!</p>
+
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <p>123 Botanical Avenue<br>Green District, City 45678</p>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-phone-alt"></i>
+                <p>+966 50 123 4567<br>Mon-Sat, 9AM to 8PM</p>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <p>support@petalandstem.com<br>info@petalandstem.com</p>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h2>Send a Message</h2>
+            <p style="margin-bottom: 25px; color: #666;">Fill out the form below and we will respond within 24 hours.
+            </p>
+
+            <p id="error-msg">Please fix the errors below.</p>
+
+            <form id="myForm" onsubmit="return validateContactForm(event)">
+                <label style="font-weight: bold; display: block; margin-bottom: 5px;">Full Name</label>
+                <input type="text" id="name" placeholder="Huda Alshammari" pattern="[A-Za-z ]+" title="Letters only"
+                    required>
+
+                <label style="font-weight: bold; display: block; margin-bottom: 5px;">Email Address</label>
+                <input type="email" id="email" placeholder="khaHudaled@example.com" required>
+
+                <label style="font-weight: bold; display: block; margin-bottom: 5px;">Phone Number</label>
+                <input type="tel" id="phone" placeholder="05X XXX XXXX" pattern="^05[0-9]{8}$"
+                    title="Must start with 05 and be 10 digits" required>
+
+                <label style="font-weight: bold; display: block; margin-bottom: 5px;">Your Message</label>
+                <textarea rows="5" placeholder="How can we help you today?" required></textarea>
+
+                <button type="submit" class="btn" style="width: 100%; font-size: 1.1rem; padding: 15px;">Submit
+                    Form</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Petal & Stem. All Rights Reserved.</p>
+        <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Snapchat</a></li>
+        </ul>
+    </footer>
+
+    <script>
+        function validateContactForm(e) {
+            e.preventDefault();
+            let email = document.getElementById("email").value;
+            let errorMsg = document.getElementById("error-msg");
+
+            if (!email.includes("@")) {
+                errorMsg.style.display = "block";
+                errorMsg.innerText = "Error: Please enter a valid email address containing '@'.";
+                return false;
+            }
+
+            alert("Thank you! Your message has been sent successfully.");
+            document.getElementById("myForm").reset();
+            errorMsg.style.display = "none";
+            return true;
+        }
+    </script>
+</body>
+
+</html>

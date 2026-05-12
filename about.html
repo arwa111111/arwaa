@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About Us</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .about-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .about-header h2 {
+            font-size: 2.5rem;
+            color: var(--dark);
+        }
+
+        .about-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 40px;
+            align-items: center;
+        }
+
+        .text-box {
+            flex: 1 1 400px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .text-box h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+
+        .video-box {
+            flex: 1 1 400px;
+            text-align: center;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            border: 5px solid white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="main-header">
+        <a href="index.html" class="logo">Petal & Stem</a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="flowers.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="group.html">Group Info</a>
+        </nav>
+    </header>
+
+    <div class="about-container slide-up-element">
+        <div class="about-header">
+            <h2>About Petal & Stem</h2>
+            <p style="color: #777; margin-top: 10px;">Cultivating beauty, one petal at a time.</p>
+        </div>
+
+        <div class="about-content">
+            <div class="text-box">
+                <h3>Our Story</h3>
+                <p style="margin-bottom: 15px;">Founded in 2020, Petal & Stem began as a small botanical workshop with a
+                    simple mission: to reconnect people with nature. We believe that flowers are more than just
+                    decorations; they are expressions of emotion, art, and life.</p>
+                <p>Over the years, we have grown into a full-scale floral studio, partnering with local organic farms to
+                    bring you rare, vibrant, and sustainable plant life.</p>
+
+                <h3 style="margin-top: 30px;">Our Commitment</h3>
+                <p>We guarantee 100% freshness on all our deliveries. Our team of dedicated botanists and floral
+                    designers work around the clock to ensure every arrangement meets our rigorous standards before it
+                    leaves our shop.</p>
+            </div>
+
+            <div class="video-box floating-element">
+                <video controls autoplay muted loop>
+                    <source src="vido/flowerVido.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Petal & Stem. All Rights Reserved.</p>
+        <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Snapchat</a></li>
+        </ul>
+    </footer>
+
+</body>
+
+</html>

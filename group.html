@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Group Info</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .info-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 40px;
+            background: #fff;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            border-radius: 10px;
+        }
+
+        .project-header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        th,
+        td {
+            padding: 15px 20px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background-color: var(--primary);
+            color: white;
+            font-size: 1.1rem;
+        }
+
+        tr:hover {
+            background-color: #fafafa;
+        }
+
+        .tech-list {
+            margin: 20px 0 30px 40px;
+            line-height: 1.8;
+            color: #444;
+            font-size: 1.1rem;
+        }
+
+        .tech-list li::marker {
+            color: var(--primary);
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="main-header">
+        <a href="index.html" class="logo">Petal & Stem</a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="flowers.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="group.html">Group Info</a>
+        </nav>
+    </header>
+
+    <div class="info-container slide-up-element">
+        <div class="project-header">
+            <h2 style="font-size: 2.5rem; color: var(--dark);">CIT 1251 Final Project</h2>
+            <p style="color: #777; margin-top: 10px; font-size: 1.1rem;">E-Commerce Web Application Development</p>
+        </div>
+
+        <h3>Project Overview</h3>
+        <p style="margin-top: 15px; line-height: 1.6; color: #555;">This website, "Petal & Stem", was developed as the
+            final requirement for the CIT 1251 course. The goal of this project was to demonstrate proficiency in
+            front-end web technologies by building a fully responsive, multi-page e-commerce interface.</p>
+
+        <h3 style="margin-top: 30px;">Technologies Utilized</h3>
+        <ol class="tech-list">
+            <li>HTML5 (Semantic structuring, Forms, Multimedia)</li>
+            <li>CSS3 (Flexbox, CSS Grid, Keyframe Animations, External Styling)</li>
+            <li>JavaScript (DOM Manipulation, Form Validation, Alerts)</li>
+            <li>Swiper.js CDN (Interactive Sliders)</li>
+            <li>Font Awesome CDN (Iconography)</li>
+        </ol>
+
+        <h3 style="margin-top: 40px;">Group Members</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Student Name</th>
+                    <th>Student ID</th>
+                    <th>Section NO.</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Haneen Alatawi</td>
+                    <td>451002391</td>
+                    <td>266</td>
+                </tr>
+                <tr>
+                    <td>Shahad Ayed</td>
+                    <td>461016745</td>
+                    <td>266</td>
+                </tr>
+                <tr>
+                    <td>Arwa Hamad</td>
+                    <td>461007156</td>
+                    <td>266</td>
+                </tr>
+                <tr>
+                    <td>Hadeel Sultan</td>
+                    <td>461003422</td>
+                    <td>266</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Petal & Stem. All Rights Reserved.</p>
+        <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Snapchat</a></li>
+        </ul>
+    </footer>
+
+</body>
+
+</html>
